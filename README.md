@@ -2,7 +2,8 @@
 - Literature: [papers](https://github.com/BhaveshG29/FoML-Project/tree/main/papers)
 - Dataset: [datasets](https://github.com/BhaveshG29/FoML-Project/tree/main/datasets)
 - Code: [code](https://github.com/BhaveshG29/FoML-Project/tree/main/code)
-- Report: [report and slides](https://github.com/BhaveshG29/FoML-Project/tree/main/report)
+- Report: [report](https://github.com/BhaveshG29/FoML-Project/blob/main/report/report.pdf)
+- Slides: [slides](https://github.com/BhaveshG29/FoML-Project/blob/main/report/slides.pdf)
 - Results: [logs](https://github.com/BhaveshG29/FoML-Project/tree/main/logs)
 
 # FNN vs. CNN on Grayscale Image Classification
